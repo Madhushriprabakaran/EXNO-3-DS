@@ -227,7 +227,26 @@ plt.show()
 
 
 # SUMMARY
-The experiment focuses on Feature Encoding and Transformation. Initially, the dataset is loaded using Pandas. Feature Encoding techniques such as Ordinal, Label, One Hot, Binary and Target Encoding are applied to convert categorical values into numerical values, making them suitable for machine learning algorithms. Next, Function Transformations such as Log, Reciprocal, Square Root and Square, along with Power Transformations such as Box-Cox and Yeo-Johnson, are performed to reduce data skewness and improve the distribution of numerical features. Finally, Q-Q plots are used to compare the data distribution before and after transformation.
+
+1. The dataset is loaded using the Pandas library for processing.
+
+2. Ordinal Encoding is used to convert ordered categorical values into numerical values.
+
+3. Label Encoding converts categorical labels into numerical codes.
+
+4. One Hot Encoding creates separate binary columns for each category.
+
+5. Binary Encoding converts categorical values into binary digits to reduce the number of columns.
+
+6. Target Encoding replaces categorical values with numerical values based on the target column.
+
+7. Log, Reciprocal, Square Root and Square Transformations are applied to change the distribution of numerical data.
+
+8. Box-Cox and Yeo-Johnson Transformations are used to reduce skewness in numerical features.
+
+9. Q-Q plots are used to compare the data distribution before and after transformation.
+
+10. Finally, the transformed dataset is saved in CSV format for further use.
 
 
 # RESULT:
